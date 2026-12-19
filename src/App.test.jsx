@@ -112,3 +112,8 @@ describe('App', () => {
     expect(fetchCharacters).toHaveBeenCalledTimes(2)
   })
 })
+
+
+it('демонстраційний тест навмисно падає', () => {
+  expect(1).toBe(2)
+})
